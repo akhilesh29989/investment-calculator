@@ -1,7 +1,7 @@
 import { calculateInvestmentResults, formatter } from "../util/investment";
  
 export default function Results({ input }) {
- 
+   const resultsData = [];
    const resultsData = calculateInvestmentResults(input);
   
   return (
@@ -14,7 +14,7 @@ export default function Results({ input }) {
             <th>Interest (Year)</th>
             <th>Total Interest</th>
             <th>Invested Capital</th>
-          </tr>
+          </tr> 
         </thead>
         <tbody>
           {resultsData.map((yearData) => {
